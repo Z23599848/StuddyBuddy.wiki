@@ -1,1 +1,1 @@
-Welcome to the SoftwareEngineering wiki!
+Welcome to our project StudyBuddy wiki!
